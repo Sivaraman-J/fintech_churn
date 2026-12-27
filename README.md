@@ -8,7 +8,7 @@ FinTech customers may gradually reduce account activity and eventually stop usin
 
 ## Dataset
 
-- Source: GUVI-provided project dataset (fintech_savings_dormancy.csv).
+- Source: fintech_savings_dormancy.csv.
 - Records: 100,000 customers.
 - Columns: 17.
 - Target: `churn_90d` (0 = non-churn, 1 = churn).
@@ -179,4 +179,4 @@ The project demonstrates an end-to-end classification workflow, from data cleani
 
 ## Author
 
-Sivaraman — GUVI Data Science Project
+Sivaraman
