@@ -1,0 +1,78 @@
+{
+  "selected_model": "Logistic Regression (Log)",
+  "target": "churn_90d",
+  "feature_columns": [
+    "age",
+    "region",
+    "employment_type",
+    "annual_income_inr",
+    "account_tenure_months",
+    "app_plan",
+    "monthly_transactions",
+    "monthly_spend_inr",
+    "average_balance_inr",
+    "failed_payments_6m",
+    "support_tickets_6m",
+    "days_since_last_login",
+    "has_savings_goal",
+    "auto_save_enabled"
+  ],
+  "numeric_columns": [
+    "age",
+    "annual_income_inr",
+    "account_tenure_months",
+    "monthly_transactions",
+    "monthly_spend_inr",
+    "average_balance_inr",
+    "failed_payments_6m",
+    "support_tickets_6m",
+    "days_since_last_login"
+  ],
+  "categorical_columns": [
+    "region",
+    "employment_type",
+    "app_plan"
+  ],
+  "binary_columns": [
+    "has_savings_goal",
+    "auto_save_enabled"
+  ],
+  "category_options": {
+    "region": [
+      "Metro",
+      "Rural",
+      "Tier 1",
+      "Tier 2"
+    ],
+    "employment_type": [
+      "Gig/Contract",
+      "Salaried",
+      "Self-employed",
+      "Student",
+      "Unemployed"
+    ],
+    "app_plan": [
+      "Basic",
+      "Plus",
+      "Premium"
+    ]
+  },
+  "excluded_columns": [
+    "customer_id",
+    "risk_segment"
+  ],
+  "high_threshold": 0.13,
+  "medium_threshold": 0.065,
+  "threshold_objective": "Validation maximum F1 using grid of 0.01 increments",
+  "medium_threshold_note": "Half of high threshold; demonstration heuristic",
+  "calibration_method": "None; raw model estimates",
+  "risk_actions": {
+    "High": "Prioritize service review and personalized support.",
+    "Medium": "Monitor engagement and offer relevant assistance.",
+    "Low": "Continue routine service and engagement."
+  },
+  "sklearn_version": "1.10.0",
+  "pandas_version": "2.3.3",
+  "numpy_version": "2.5.5",
+  "joblib_version": "1.6.0"
+}

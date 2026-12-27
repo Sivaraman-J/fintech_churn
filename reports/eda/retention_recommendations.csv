@@ -1,0 +1,6 @@
+segment,customer_count,churn_count,non_churn_count,churn_rate_pct,population_pct,churn_lift,feature,recommended_action
+3+,1854,457,1397,24.64940668824164,1.854,4.929881337648328,failed_payment_band,Investigate and resolve payment failures.
+3+,3043,532,2511,17.482747288859677,3.0429999999999997,3.4965494577719354,support_ticket_band,Prioritize ticket resolution and service recovery.
+31-90,2044,240,1804,11.741682974559687,2.044,2.3483365949119372,login_inactivity_band,Trial helpful re-engagement reminders.
+1-6,8362,767,7595,9.17244678306625,8.362,1.83448935661325,tenure_band,Improve customer onboarding and lifecycle support.
+1-4,13917,937,12980,6.7327728677157435,13.916999999999998,1.3465545735431488,transaction_band,Review transaction friction and offer assistance.

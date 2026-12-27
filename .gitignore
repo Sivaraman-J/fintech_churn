@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Customer-level datasets: regenerate locally unless sharing is authorized
+data/raw/
+data/processed/
+data/predictions/
+
+# Operating system and temporary files
+.DS_Store
+Thumbs.db
+*.log
